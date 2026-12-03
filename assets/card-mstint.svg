@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 360" width="1300" height="360" role="img" aria-labelledby="t">
+  <title id="t">M-Stint: Multi-series live motorsport timing platform supporting 7 championships.</title>
+  <style>
+    @keyframes blink{0%,100%{opacity:1}50%{opacity:.22}}
+    .blink{animation:blink 1.4s ease-in-out infinite}
+    @keyframes flow{from{stroke-dashoffset:48}to{stroke-dashoffset:0}}
+    .flow{stroke-dasharray:6 6;animation:flow 1.8s linear infinite}
+    @keyframes bar{0%,100%{transform:scaleX(.55)}50%{transform:scaleX(1)}}
+    .bar{transform-box:fill-box;transform-origin:left center;animation:bar 2.6s ease-in-out infinite}
+    .b2{animation-delay:-.6s}.b3{animation-delay:-1.2s}.b4{animation-delay:-1.8s}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+  <defs>
+    <clipPath id="c"><rect width="1300" height="360" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect x="500" width="800" height="360" fill="#09090B"/>
+    <path d="M500 0V360M522 0V360M544 0V360M566 0V360M588 0V360M610 0V360M632 0V360M654 0V360M676 0V360M698 0V360M720 0V360M742 0V360M764 0V360M786 0V360M808 0V360M830 0V360M852 0V360M874 0V360M896 0V360M918 0V360M940 0V360M962 0V360M984 0V360M1006 0V360M1028 0V360M1050 0V360M1072 0V360M1094 0V360M1116 0V360M1138 0V360M1160 0V360M1182 0V360M1204 0V360M1226 0V360M1248 0V360M1270 0V360M1292 0V360M500 0H1300M500 22H1300M500 44H1300M500 66H1300M500 88H1300M500 110H1300M500 132H1300M500 154H1300M500 176H1300M500 198H1300M500 220H1300M500 242H1300M500 264H1300M500 286H1300M500 308H1300M500 330H1300M500 352H1300" stroke="rgba(255,255,255,.045)" stroke-width="1"/>
+    
+    <rect width="500" height="360" fill="#FAFAFA"/>
+    <text x="40" y="52" fill="#52525B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.2">01 · LIVE TIMING PLATFORM</text>
+    <text x="40" y="114" fill="#09090B" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-1.2">M-Stint</text>
+    <text x="40" y="164" fill="#27272A" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="600">Multi-series live motorsport timing</text>
+    <text x="40" y="194" fill="#27272A" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="600" opacity=".88">hub with WebSocket delta streaming.</text>
+    <line x1="40" y1="258" x2="460" y2="258" stroke="rgba(9,9,11,.14)" stroke-width="1"/>
+    <text x="40" y="308" fill="#09090B" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="-0.6">7</text><text x="40" y="331" fill="#52525B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">F1 · GP · WEC</text><text x="205" y="308" fill="#09090B" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="-0.6">WS</text><text x="205" y="331" fill="#52525B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">Delta Engine</text><text x="345" y="308" fill="#09090B" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="-0.6">0–90s</text><text x="345" y="331" fill="#52525B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">TV Sync Buffer</text>
+    
+
+    <!-- Left Window: Hub-and-Spoke Stream Architecture -->
+    <rect x="536" y="30" width="352" height="300" rx="16" fill="#111114" stroke="rgba(255,255,255,.14)"/>
+    <circle class="blink" cx="560" cy="56" r="4.5" fill="#FFFFFF"/>
+    <text x="574" y="61" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700">PUB/SUB PIPELINE // 7 SERIES</text>
+
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">
+      <rect x="558" y="84" width="132" height="36" rx="8" fill="#18181B" stroke="rgba(255,255,255,.14)"/>
+      <text x="572" y="106" fill="#F4F4F5" font-weight="600">F1/2/3 SignalR</text>
+
+      <rect x="558" y="132" width="132" height="36" rx="8" fill="#18181B" stroke="rgba(255,255,255,.14)"/>
+      <text x="572" y="154" fill="#F4F4F5" font-weight="600">MotoGP · WRC</text>
+
+      <rect x="558" y="180" width="132" height="36" rx="8" fill="#18181B" stroke="rgba(255,255,255,.14)"/>
+      <text x="572" y="202" fill="#F4F4F5" font-weight="600">WEC Al Kamel</text>
+
+      <rect x="558" y="228" width="132" height="36" rx="8" fill="#18181B" stroke="rgba(255,255,255,.14)"/>
+      <text x="572" y="250" fill="#F4F4F5" font-weight="600">NASCAR Poll</text>
+
+      <path class="flow" d="M690 102 L746 174 M690 150 L746 174 M690 198 L746 174 M690 246 L746 174" fill="none" stroke="rgba(255,255,255,.5)" stroke-width="1.5"/>
+
+      <rect x="746" y="136" width="122" height="76" rx="10" fill="#FFFFFF"/>
+      <text x="762" y="168" fill="#09090B" font-weight="800">NORMALIZER</text>
+      <text x="762" y="188" fill="#52525B" font-size="11">WS · Redis</text>
+    </g>
+    <text x="558" y="302" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">FASTAPI + NEXT.JS + ZUSTAND</text>
+
+    <!-- Right Window: Monochrome Timing Tower -->
+    <rect x="908" y="30" width="356" height="300" rx="16" fill="#111114" stroke="rgba(255,255,255,.14)"/>
+    <text x="930" y="61" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700">TIMING TOWER // TABULAR</text>
+    <rect x="1186" y="44" width="56" height="22" rx="11" fill="#FFFFFF"/>
+    <text x="1198" y="59" fill="#09090B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="800">LIVE</text>
+
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">
+      <rect x="930" y="84" width="312" height="44" rx="8" fill="#18181B"/>
+      <rect x="930" y="84" width="4" height="44" rx="2" fill="#FFFFFF"/>
+      <text x="948" y="111" fill="#FFFFFF" font-weight="800">P1</text>
+      <text x="984" y="111" fill="#F4F4F5">1:12.408</text>
+      <text x="1068" y="111" fill="#A1A1AA">INT</text>
+      <rect class="bar" x="1188" y="101" width="38" height="8" rx="4" fill="#FFFFFF"/>
+
+      <rect x="930" y="140" width="312" height="44" rx="8" fill="#18181B"/>
+      <rect x="930" y="140" width="4" height="44" rx="2" fill="#D4D4D8"/>
+      <text x="948" y="167" fill="#E4E4E7" font-weight="800">P2</text>
+      <text x="984" y="167" fill="#D4D4D8">+0.214</text>
+      <text x="1068" y="167" fill="#71717A">S1 PB</text>
+      <rect class="bar b2" x="1188" y="157" width="38" height="8" rx="4" fill="#D4D4D8"/>
+
+      <rect x="930" y="196" width="312" height="44" rx="8" fill="#18181B"/>
+      <rect x="930" y="196" width="4" height="44" rx="2" fill="#A1A1AA"/>
+      <text x="948" y="223" fill="#D4D4D8" font-weight="800">P3</text>
+      <text x="984" y="223" fill="#A1A1AA">+0.682</text>
+      <text x="1068" y="223" fill="#71717A">REPLAY</text>
+      <rect class="bar b3" x="1188" y="213" width="38" height="8" rx="4" fill="#A1A1AA"/>
+
+      <rect x="930" y="252" width="312" height="44" rx="8" fill="#18181B"/>
+      <rect x="930" y="252" width="4" height="44" rx="2" fill="#52525B"/>
+      <text x="948" y="279" fill="#A1A1AA" font-weight="800">P4</text>
+      <text x="984" y="279" fill="#A1A1AA">+1.105</text>
+      <text x="1068" y="279" fill="#71717A">PIT</text>
+      <rect class="bar b4" x="1188" y="269" width="38" height="8" rx="4" fill="#71717A"/>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="1299" height="359" rx="19.5" fill="none" stroke="rgba(255,255,255,.16)"/>
+</svg>
